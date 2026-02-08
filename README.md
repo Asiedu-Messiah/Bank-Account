@@ -1,0 +1,1 @@
+Bank Account System** Fields: accountNumber (final), accountHolder (final), balance, accountType, isActive. Methods: deposit(double amount): Add to balance if account is active. withdraw(double amount): Deduct from balance if sufficient funds and account is active. closeAccount(): Set isActive to false only if balance is zero.
